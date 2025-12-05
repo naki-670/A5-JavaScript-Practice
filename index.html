@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Fancify Shamcify</title>
+
+		<!-- link to your script file here -->
+		<script src="fancifymytext.js"></script>
+		
+	</head>
+
+	<body>
+		<h1>Fancify my Text</h1>
+		<!-- Your UI controls go here -->
+
+		<!-- A field for users to enter large (multi-line) amounts of text.
+				It should be 4 rows by 30 columns in size.
+				Wrap it in a bordered field set box with the label "Text". -->
+		<fieldset>	
+			<textarea id="user_field" name="user_field" rows="4" cols="30">Enter text here
+			</textarea>
+		</fieldset>
+		
+		<!-- Add a second bordered field set box labeled "Fancify" that contains the following controls:
+				A button labeled: Bigger!
+				Two radio buttons labeled "FancyShmancy" and "BoringBetty" -->
+		<form>
+			<fieldset>
+				<legend> Fancify </legend>
+
+				<button onclick="bigger()" type="button" id="bigButton">Bigger!</button>
+
+				<div class = "radio-buttons">
+					<input type="radio" id="fs-button" name="textStyle" onchange="changeStyle()">
+					<label for="fs-button">FancyShmancy</label><br>
+					<!-- the name attribute makes it so only one radio button can be selected at a time-->
+					<input type="radio" id="bb-button" name="textStyle" onchange="changeStyle()">
+					<label for="bb-button">BoringBetty</label><br>
+				</div>
+				
+				<!-- Add a new button to the HTML with the text "Moo" that, when clicked, uppercases the text in the text area.
+					Use the value property of the text area. -->
+				<button onclick="mooChanges()" type="button" id="mooButton">Moo</button>
+
+			</fieldset>
+		</form>
+		
+	</body>
+</html>
